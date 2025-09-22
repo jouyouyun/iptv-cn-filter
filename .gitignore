@@ -1,0 +1,5 @@
+.*.swp
+.*.swap
+/config.json
+/filtered.m3u
+/index.m3u
